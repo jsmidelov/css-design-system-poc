@@ -1,0 +1,72 @@
+@layer tokens {
+  :root {
+    --primitive-color-white: #ffffff;
+    --primitive-color-black: #000000;
+
+    --primitive-color-neutral-0: #ffffff;
+    --primitive-color-neutral-50: #fafafa;
+    --primitive-color-neutral-100: #f4f4f5;
+    --primitive-color-neutral-200: #e4e4e7;
+    --primitive-color-neutral-300: #d4d4d8;
+    --primitive-color-neutral-400: #a1a1aa;
+    --primitive-color-neutral-500: #71717a;
+    --primitive-color-neutral-600: #52525b;
+    --primitive-color-neutral-700: #3f3f46;
+    --primitive-color-neutral-800: #27272a;
+    --primitive-color-neutral-900: #18181b;
+    --primitive-color-neutral-950: #09090b;
+
+    --primitive-color-brand-50: #ecfdf5;
+    --primitive-color-brand-100: #d1fae5;
+    --primitive-color-brand-200: #a7f3d0;
+    --primitive-color-brand-300: #6ee7b7;
+    --primitive-color-brand-400: #34d399;
+    --primitive-color-brand-500: #10b981;
+    --primitive-color-brand-600: #059669;
+    --primitive-color-brand-700: #047857;
+    --primitive-color-brand-800: #065f46;
+    --primitive-color-brand-900: #064e3b;
+    --primitive-color-brand-950: #022c22;
+
+    --primitive-color-danger-500: #dc2626;
+    --primitive-color-danger-100: #f87171;
+
+    --primitive-font-family-sans: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --primitive-font-family-mono: 'SFMono-Regular', SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+
+    --primitive-font-size-100: 0.875rem;
+    --primitive-font-size-200: 1rem;
+    --primitive-font-size-300: 1.125rem;
+    --primitive-font-size-400: 1.25rem;
+    --primitive-font-size-500: 1.5rem;
+
+    --primitive-line-height-tight: 1.25;
+    --primitive-line-height-normal: 1.5;
+    --primitive-line-height-relaxed: 1.65;
+
+    --primitive-space-0: 0;
+    --primitive-space-1: 0.25rem;
+    --primitive-space-2: 0.5rem;
+    --primitive-space-3: 0.75rem;
+    --primitive-space-4: 1rem;
+    --primitive-space-5: 1.25rem;
+    --primitive-space-6: 1.5rem;
+    --primitive-space-8: 2rem;
+
+    --primitive-radius-none: 0;
+    --primitive-radius-xs: 2px;
+    --primitive-radius-sm: 4px;
+    --primitive-radius-md: 6px;
+    --primitive-radius-lg: 8px;
+    --primitive-radius-xl: 12px;
+
+    --primitive-border-width-1: 1px;
+    --primitive-border-width-2: 2px;
+
+    --primitive-shadow-sm: 0 1px 2px 0 rgb(15 23 42 / 0.08);
+    --primitive-shadow-md: 0 8px 20px -10px rgb(15 23 42 / 0.25);
+
+    --primitive-duration-fast: 120ms;
+    --primitive-duration-normal: 200ms;
+  }
+}
